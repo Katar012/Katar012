@@ -1,6 +1,7 @@
+
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="240"
-     viewBox="0 0 1200 240">
+     width="1200" height="675"
+     viewBox="0 0 1200 675">
 
   <style>
     text {
@@ -24,9 +25,9 @@
     }
   </style>
 
-  <rect width="1200" height="240" fill="#000000"/>
+  <rect width="1200" height="675" fill="#000000"/>
 
-  <g transform="translate(600 120)">
+  <g transform="translate(600 337.5)">
     <text fill="#803333" style="animation-delay:0s">Hola</text>
     <text fill="#2d4373" style="animation-delay:1s">مرحبا</text>
     <text fill="#b4903b" style="animation-delay:2s">Bonjour</text>
