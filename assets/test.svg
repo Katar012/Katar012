@@ -1,4 +1,3 @@
-
 <svg xmlns="http://www.w3.org/2000/svg"
      width="1200" height="675"
      viewBox="0 0 1200 675">
@@ -11,12 +10,12 @@
       text-anchor: middle;
       dominant-baseline: central;
       opacity: 0;
-      animation: greeting 4s linear infinite;
+      animation: greeting 4s steps(1, end) infinite;
     }
 
     @keyframes greeting {
-      0%, 4.166666% { opacity: 1; }
-      4.166667%, 100% { opacity: 0; }
+      0%, 24.999%   { opacity: 1; }
+      25%, 100%     { opacity: 0; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -32,10 +31,7 @@
     <text fill="#2d4373" style="animation-delay:1s">Portfolio</text>
     <text fill="#b4903b" style="animation-delay:2s">Portfolio</text>
     <text fill="#299588" style="animation-delay:3s">Portfolio</text>
-    <text fill="#803333" style="animation-delay:4s">Portfolio</text>
-    <text fill="#2d4373" style="animation-delay:5s">Portfolio</text>
-    <text fill="#b4903b" style="animation-delay:6s">Portfolio</text>
-    <text fill="#299588" style="animation-delay:7s">Portfolio</text>
   </g>
-<!-- chismosin -->
+
+  <!-- chismosin -->
 </svg>
