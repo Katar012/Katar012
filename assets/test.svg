@@ -11,7 +11,7 @@
       text-anchor: middle;
       dominant-baseline: central;
       opacity: 0;
-      animation: greeting 10s linear infinite;
+      animation: greeting 4s linear infinite;
     }
 
     @keyframes greeting {
@@ -32,6 +32,10 @@
     <text fill="#2d4373" style="animation-delay:1s">Portfolio</text>
     <text fill="#b4903b" style="animation-delay:2s">Portfolio</text>
     <text fill="#299588" style="animation-delay:3s">Portfolio</text>
+    <text fill="#803333" style="animation-delay:4s">Portfolio</text>
+    <text fill="#2d4373" style="animation-delay:5s">Portfolio</text>
+    <text fill="#b4903b" style="animation-delay:6s">Portfolio</text>
+    <text fill="#299588" style="animation-delay:7s">Portfolio</text>
   </g>
 <!-- chismosin -->
 </svg>
