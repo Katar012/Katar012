@@ -11,7 +11,7 @@
       text-anchor: middle;
       dominant-baseline: central;
       opacity: 0;
-      animation: greeting 24s linear infinite;
+      animation: greeting 4s linear infinite;
     }
 
     @keyframes greeting {
